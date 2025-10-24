@@ -1,1 +1,2 @@
-Personal portfolio website of Daniel Dauda – Frontend Developer. Built with HTML, CSS, and JavaScript to showcase projects, skills, and contact info.
+Daniel Dauda Portfolio
+Frontend developer portfolio website built with HTML, CSS, and JS.
